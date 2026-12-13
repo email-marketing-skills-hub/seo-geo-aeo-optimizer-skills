@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#06262C"/><stop offset="1" stop-color="#0B564B"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0C494C"/><stop offset="1" stop-color="#117B67"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#38DAA8" stop-opacity=".19"/><stop offset="1" stop-color="#38DAA8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="22" height="22"><circle cx="4" cy="4" r="1.2" fill="#ACF9DC" opacity=".14"/></pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect x="739" width="541" height="640" fill="url(#dots)"/>
+  <circle cx="1001" cy="334" r="296" fill="url(#glow)"/>
+  <rect x="39" y="39" width="1202" height="562" rx="29" fill="none" stroke="#A6F7D6" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M776 117v406" stroke="#A6F7D6" stroke-opacity=".30" stroke-width="2" stroke-dasharray="3 9"/>
+  <rect x="91" y="106" width="225" height="42" rx="21" fill="#194A49" stroke="#A9F5DB" stroke-opacity=".34"/>
+  <circle cx="112" cy="127" r="4.5" fill="#B8FFE3"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="129" y="133" fill="#D0FAED" font-size="15" font-weight="bold" letter-spacing="1.4">AUTOMATIONS.APP</text>
+    <text x="86" y="259" fill="#F1FFF7" font-size="76" font-weight="bold" letter-spacing="-3">SEO, GEO &amp; AEO</text>
+    <text x="85" y="356" fill="#B7F9D5" font-size="88" font-weight="bold" letter-spacing="-3">Optimizer</text>
+    <text x="92" y="424" fill="#CAE8E5" font-size="26">Audit your site. Plan what to publish next.</text>
+    <text x="92" y="461" fill="#CAE8E5" font-size="26">Get ready for search and AI answers.</text>
+    <rect x="90" y="509" width="207" height="43" rx="21.5" fill="#D6F6AA"/>
+    <text x="109" y="537" font-size="16" font-weight="bold" letter-spacing=".9" fill="#183F35">19 AGENT SKILLS</text>
+  </g>
+  <g opacity=".31" transform="rotate(13 1009 323)">
+    <rect x="846" y="154" width="328" height="329" rx="79" fill="none" stroke="#9AF2D7" stroke-width="2"/>
+  </g>
+  <rect x="851" y="165" width="317" height="317" rx="76" fill="#052F31" opacity=".77" transform="translate(1 14)"/>
+  <rect x="851" y="165" width="317" height="317" rx="76" fill="url(#tile)" stroke="#A5F1D4" stroke-opacity=".46" stroke-width="2"/>
+  <rect x="867" y="181" width="285" height="285" rx="64" fill="none" stroke="#A5F1D4" stroke-opacity=".23" stroke-width="2"/>
+  <path d="M1028 339l56 56" stroke="#063B3E" stroke-width="35" stroke-linecap="round" transform="translate(2 5)"/>
+  <path d="M1028 339l56 56" stroke="#DBFFE6" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="982" cy="292" r="69" fill="#155150" stroke="#DBFFE6" stroke-width="20"/>
+  <path d="M949 313v-26m31 26v-38m31 38v-55" fill="none" stroke="#92F4C8" stroke-width="14" stroke-linecap="round"/>
+  <path d="M1086 219Q1090 245 1116 249Q1090 253 1086 279Q1082 253 1056 249Q1082 245 1086 219Z" fill="#F9E28D"/>
+  <circle cx="1112" cy="287" r="7" fill="#C7FCEC"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="tile" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#063E43"/><stop offset="1" stop-color="#086E62"/>
+    </linearGradient>
+    <linearGradient id="lens" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#F3FFE0"/><stop offset="1" stop-color="#A8FFD9"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="476" height="476" rx="111" fill="url(#tile)"/>
+  <rect x="43" y="43" width="426" height="426" rx="91" fill="none" stroke="#AEFFE3" stroke-width="3" opacity=".32"/>
+  <path d="M289 301l80 80" stroke="#0B302F" stroke-width="61" stroke-linecap="round" transform="translate(3 6)"/>
+  <path d="M289 301l80 80" stroke="url(#lens)" stroke-width="46" stroke-linecap="round"/>
+  <circle cx="219" cy="229" r="107" fill="#104C50" stroke="url(#lens)" stroke-width="30"/>
+  <path d="M167 269v-37m47 37v-62m47 62v-89" fill="none" stroke="#92F4C8" stroke-width="23" stroke-linecap="round"/>
+  <path d="M380 95Q385 136 426 141Q385 147 380 188Q374 147 333 141Q374 136 380 95Z" fill="#FBE082"/>
+  <circle cx="420" cy="199" r="11" fill="#C7FCEC"/>
+</svg>

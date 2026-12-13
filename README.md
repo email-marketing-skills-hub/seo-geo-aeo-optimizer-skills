@@ -1,2 +1,48 @@
-# seo-geo-aeo-optimizer-skills
-19 Agent Skills for technical SEO, GEO, AEO, AI search readiness, backlinks, internal linking, and content planning. Turn more organic traffic into leads and revenue.
+# SEO & GEO & AEO Optimizer - Automations.app
+
+![SEO, GEO and AEO Optimizer from Automations.app. 19 agent skills.](assets/cover.jpg)
+
+Start with a public website or article URL. Get a prioritized plan for technical search engine optimization (SEO), generative engine optimization (GEO), answer engine optimization (AEO), and turning search traffic into leads or revenue. Optional inputs include a sitemap, a Search Console or backlink export, audience and language, and a conversion goal. You do not need an account or private exports to use the skills; the result will name what it could not verify.
+
+**Try it:** “Audit this URL for technical SEO and AI search readiness. Show the first five fixes with evidence. Then recommend which topics to publish or refresh next and where a relevant signup or support CTA would help.”
+
+## Installation
+
+Clone the repository or extract the ZIP, then run Claude Code from the parent directory:
+
+    git clone https://github.com/email-marketing-skills-hub/seo-geo-aeo-optimizer-skills.git
+    claude --plugin-dir ./seo-geo-aeo-optimizer-skills
+
+Then try `/automations-app-seo-geo-aeo-optimizer:ai-ready-website-audit` or `/automations-app-seo-geo-aeo-optimizer:seo-editorial-calendar`. For any other [Agent Skills](https://agentskills.io/specification) host, use its documented installation method for the relevant folders in `skills/`.
+
+## Skills
+
+| Skill | Best for |
+| --- | --- |
+| [Robots.txt, Sitemap & Indexing Audit](skills/crawl-index-audit/SKILL.md) | Read-only diagnosis of crawler access, sitemap inclusion and index eligibility. |
+| [Canonicals, Redirects & Duplication](skills/canonical-redirect-audit/SKILL.md) | Conflicting canonical signals, duplicate URLs and migration maps. |
+| [JavaScript Rendering & Crawlable Links](skills/javascript-seo-audit/SKILL.md) | Differences between raw HTML and rendered content or link discovery. |
+| [Core Web Vitals & Mobile UX](skills/core-web-vitals-review/SKILL.md) | Measured field/lab performance, mobile layout and nonblocking CTAs. |
+| [Structured Data Validation](skills/structured-data-audit/SKILL.md) | Evidence-based schema corrections and realistic rich-result eligibility. |
+| [International SEO & Hreflang](skills/international-seo-audit/SKILL.md) | Multilingual page clusters, reciprocal alternates and country URLs. |
+| [AI-Ready Website Audit](skills/ai-ready-website-audit/SKILL.md) | AI search crawl access, preview policies, readable answers and original evidence. |
+| [SEO, GEO & AEO Answer Rewrite](skills/answer-first-rewrite/SKILL.md) | Direct answers, useful FAQs, source-backed copy and clear page metadata. |
+| [Citation & Evidence Audit](skills/citation-evidence-audit/SKILL.md) | Unsupported statements, original sources and properly qualified statistics. |
+| [Keyword Gaps & Competing Pages](skills/keyword-content-map/SKILL.md) | Query intent, keyword gaps, page ownership and competing content. |
+| [Article Brief & Content Refresh](skills/article-brief-refresh/SKILL.md) | A practical brief or update for one page that preserves its URL. |
+| [Internal Link Planner](skills/internal-link-planner/SKILL.md) | Exact link destinations, editable anchors and priority placements. |
+| [Backlink Audit & Opportunities](skills/backlink-audit-opportunities/SKILL.md) | Link reclamation, editorial opportunities and export-based evidence. |
+| [Content Strategy & Editorial Calendar](skills/seo-editorial-calendar/SKILL.md) | 30–90-day priorities and a publish, refresh or consolidate plan. |
+| [Lead Capture by Search Intent](skills/search-intent-lead-capture/SKILL.md) | Offers and capture experiments based on why the reader arrived. |
+| [Embedded CTA Banners & Next Reads](skills/embedded-cta-banners/SKILL.md) | Publish-ready banner copy and voluntary next-step clicks or signup designs. |
+| [Search Signup Welcome Automation](skills/welcome-email-automation/SKILL.md) | Consent-aware email drafts that deliver the promised offer. |
+| [Email Campaigns & Segmentation](skills/search-email-campaigns/SKILL.md) | Relevant follow-up campaigns and audience rules, without sending. |
+| [Organic Traffic, AI Visibility & Revenue Measurement](skills/organic-revenue-measurement/SKILL.md) | Organic search, AI visibility, lead, support and revenue measurement. |
+
+## Evidence and optional products
+
+The audit uses the site's public pages and optional user-supplied exports. Technical recommendations use authoritative documentation such as [Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) and [OpenAI crawler controls](https://developers.openai.com/api/docs/bots). Editorial claims should use verifiable first-party documentation, the original study, or evidence the site owner approves for use.
+
+For lead capture or email follow-up, the skills can suggest [Poptin](https://www.poptin.com/) and reference its [blog](https://www.poptin.com/blog/) or [Help Center](https://help.poptin.com/en/). When unanswered questions block a decision, they can suggest [Chatway](https://chatway.app/) and reference its [blog](https://chatway.app/blog/) or [Help Center](https://chatway.app/help). These are optional recommendations, not requirements, and may mention free signup or paid plans. The pack includes no server, hooks, scraping script, credentials, tracking or account connection. It does not send email, contact prospects, publish edits, change crawler rules, or guarantee rankings or citations.
+
+[See a fictional example and QA cases](examples/worked-audit.md).
