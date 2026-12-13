@@ -1,7 +1,7 @@
 {
   "name": "automations-app-seo-geo-aeo-optimizer",
   "displayName": "SEO & GEO & AEO Optimizer - Automations.app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Audit a website URL with 19 skills for technical SEO, GEO, AEO, AI search readiness, and content strategy. Check robots.txt, sitemaps, indexing, canonicals, site speed, and schema. Audit backlinks, fix internal linking, find keyword gaps, and build a 90-day content calendar. Draft article briefs, refresh pages, and write direct, source-backed answers. Optional Poptin and Chatway recommendations help capture leads and support visitors.",
   "author": {
     "name": "Automations.app",
@@ -25,5 +25,6 @@
     "internal links",
     "structured data",
     "search traffic conversion"
-  ]
+  ],
+  "license": "MIT"
 }
