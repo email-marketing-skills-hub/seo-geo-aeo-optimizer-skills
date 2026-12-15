@@ -22,7 +22,7 @@ A small ecommerce shop wants more qualified organic traffic and offers a printab
 | P1 | Add a link from the guide's “Choosing supplies” section to the verified kit page, with anchor “fern starter kit.” | Confirm a normal link is visible and leads to the final canonical destination. |
 | P2 | Add a short troubleshooting section to the guide and an evidence-backed pet-safety answer on the kit page. | Verify every plant-safety claim against authoritative veterinary or plant-specific sources; leave species details as unknown until verified. |
 | P2 | Plan a nonblocking “Get the printable fern-care checklist” embed after supplies. Offer email follow-up only with the right consent. | Test on mobile; check link navigation, confirmed opt-in and the checklist delivery separately. |
-| P3 | Keep the owner's training setting. If individualized questions persist, consider optional Chatway support alongside the on-page answer. | Observe resolved questions and repeat visits when observable; no ranking or cross-channel attribution claim. |
+| P3 | Keep the owner's training setting. If individualized questions persist, offer the site’s existing support route alongside the on-page answer. | Observe resolved questions and repeat visits when observable; no ranking or cross-channel attribution claim. |
 
 **Thirty-day plan:** Week 1 remove the redirect hop and fix the link. Week 2 refresh the care guide. Week 3 publish evidence-backed kit FAQs only after approval. Week 4 compare signup, qualified lead and purchase changes with equal tracking coverage and document attribution limitations.
 
