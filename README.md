@@ -39,6 +39,14 @@ Then try `/automations-app-seo-geo-aeo-optimizer:ai-ready-website-audit` or `/au
 | [Email Campaigns & Segmentation](skills/search-email-campaigns/SKILL.md) | Relevant follow-up campaigns and audience rules, without sending. |
 | [Organic Traffic, AI Visibility & Revenue Measurement](skills/organic-revenue-measurement/SKILL.md) | Organic search, AI visibility, lead, support and revenue measurement. |
 
+## Deeper workflows
+
+- Triage migrations and international storefronts by template and locale, with explicit index, render, linking and schema evidence.
+- Turn the right organic traffic into an optional signup or qualified handoff, without gating the answer or interrupting checkout.
+- Plan a permissioned campaign or welcome sequence from declared intent, and measure confirmed subscribers, qualified actions and revenue separately from visibility.
+
+[See advanced scenario checks](examples/advanced-scenarios.md).
+
 ## Evidence and optional products
 
 The audit uses the site's public pages and optional user-supplied exports. Technical recommendations use authoritative documentation such as [Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) and [OpenAI crawler controls](https://developers.openai.com/api/docs/bots). Editorial claims should use verifiable first-party documentation, the original study, or evidence the site owner approves for use.
