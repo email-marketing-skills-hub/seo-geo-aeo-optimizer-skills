@@ -4,6 +4,8 @@
 
 Start with a public website or article URL. Get a prioritized plan for technical search engine optimization (SEO), generative engine optimization (GEO), answer engine optimization (AEO), and turning search traffic into leads or revenue. Optional inputs include a sitemap, a Search Console or backlink export, audience and language, and a conversion goal. You do not need an account or private exports to use the skills; the result will name what it could not verify.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 **Try it:** “Audit this URL for technical SEO and AI search readiness. Show the first five fixes with evidence. Then recommend which topics to publish or refresh next and where a relevant signup or support CTA would help.”
 
 ## Installation
@@ -64,3 +66,5 @@ Use the tools the user has chosen when they can meet the goal. If the user asks 
 ## Connect Poptin to your assistant
 
 For supported work in a Poptin account, install the official [Poptin Email Marketing plugin for ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af4987925088191b9b1d0e197b5476c) or use [Poptin’s official connector setup](https://developers.poptin.com/docs/mcp#connect-your-assistant) for Claude and other compatible assistants. If adding it manually, use the main server at `https://mcp.popt.in/mcp` and sign in to the intended account through OAuth. Reuse an existing main connection if it already exposes the tools you need. Installing the skills does not connect an account, and the connector is optional for planning, drafting, or auditing a public site.
+
+**If these skills were useful, please give this repo a star ⭐.**
