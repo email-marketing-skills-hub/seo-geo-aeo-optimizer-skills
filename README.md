@@ -2,6 +2,8 @@
 
 ![SEO, GEO and AEO Optimizer from Automations.app. 19 agent skills.](assets/cover.jpg)
 
+**[Run a free SEO audit](https://automations.app/seo-optimizer/)** · Open the SEO Optimizer and enter your public homepage or page URL. No signup or email required. Share any useful findings with your assistant for a deeper review.
+
 Start with a public website or article URL. Get a prioritized plan for technical search engine optimization (SEO), generative engine optimization (GEO), answer engine optimization (AEO), and turning search traffic into leads or revenue. Optional inputs include a sitemap, a Search Console or backlink export, audience and language, and a conversion goal. You do not need an account or private exports to use the skills; the result will name what it could not verify.
 
 **If these skills were useful, please give this repo a star ⭐.**
