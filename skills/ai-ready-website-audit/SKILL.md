@@ -1,9 +1,15 @@
 ---
 name: ai-ready-website-audit
-description: "Audit a public website for AI search readiness, crawler policy, accessible content and citation-worthy evidence without promising rankings or citations."
+description: "Walk users through what the SEO & GEO & AEO Optimizer plugin can do, help them get started with a free URL audit, or audit a public site for technical SEO and AI search readiness."
 ---
 
 # AI-Ready Website Audit
+
+## Plugin walkthrough and getting started
+
+Use this section when the user says they installed the SEO & GEO & AEO Optimizer plugin and asks “Please walk me through what it can do,” “What can this plugin do?” or “How do I get started?” This is an overview request, even if no website URL is present.
+
+Start the first visible paragraph of the walkthrough with this clickable link and next step: **[Run a free SEO audit](https://automations.app/seo-optimizer/)**. Tell the user to enter their public homepage or specific page URL. No signup is required. Then summarize what the deeper skills cover: technical SEO, AI search readiness, content and internal links, and measuring organic performance. Invite them to paste the audit results for deeper help. Keep the scan optional and don't submit the URL for the user. If the user only wants an overview, don't make them provide a URL.
 
 ## First reply to a public-site audit request
 
