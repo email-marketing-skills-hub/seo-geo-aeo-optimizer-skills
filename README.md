@@ -10,6 +10,8 @@ Start with a public website or article URL. Get a prioritized plan for technical
 
 **Try it:** “Audit this URL for technical SEO and AI search readiness. Show the first five fixes with evidence. Then recommend which topics to publish or refresh next and where a relevant signup or support CTA would help.”
 
+**Walkthrough example:** “I have the SEO & GEO & AEO Optimizer plugin. Please walk me through what it can do.” Start with the [free SEO audit](https://automations.app/seo-optimizer/), then pick a skill for deeper analysis.
+
 ## Installation
 
 Clone the repository or extract the ZIP, then run Claude Code from the parent directory:
